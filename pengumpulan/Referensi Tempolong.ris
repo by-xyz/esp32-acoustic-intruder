@@ -1,0 +1,301 @@
+TY  - JOUR
+TI  - Real-Time Detection of Intruders Using an Acoustic Sensor and Internet-of-Things Computing
+AU  - Al-Khalli, Najeeb
+AU  - Alateeq, Saud
+AU  - Almansour, Mohammed
+AU  - Alhassoun, Yousef
+AU  - Ibrahim, Ahmed B.
+AU  - Alshebeili, Saleh A.
+PY  - 2023
+JO  - Sensors
+VL  - 23
+IS  - 13
+DO  - 10.3390/s23135792
+UR  - https://doi.org/10.3390/s23135792
+SP  - 5792
+ER  - 
+
+TY  - JOUR
+TI  - Hybrid Sensor Network-Based Indoor Surveillance System for Intrusion Detection
+AU  - Park, Hasil
+AU  - Park, Jinho
+AU  - Kim, Heegwang
+AU  - Lee, Sung Q
+AU  - Park, Kang-Ho
+AU  - Paik, Joonki
+PY  - 2018
+JO  - Symmetry
+VL  - 10
+IS  - 6
+DO  - 10.3390/sym10060181
+UR  - https://doi.org/10.3390/sym10060181
+SP  - 181
+ER  - 
+
+TY  - JOUR
+TI  - Movement Direction and Distance Classification Using a Single PIR Sensor
+AU  - Gami, Hirenkumar
+PY  - 2018
+JO  - IEEE Sensors Letters
+VL  - 2
+IS  - 1
+DO  - 10.1109/LSENS.2017.2782179
+UR  - https://doi.org/10.1109/LSENS.2017.2782179
+SP  - 1
+EP  - 4
+ER  - 
+
+TY  - JOUR
+TI  - Passive Infrared Sensor-Based Occupancy Monitoring in Smart Buildings: A Review of Methodologies and Machine Learning Approaches
+AU  - Shokrollahi, Azad
+AU  - Persson, Jan A.
+AU  - Malekian, Reza
+AU  - Sarkheyli-Hägele, Arezoo
+AU  - Karlsson, Fredrik
+PY  - 2024
+JO  - Sensors
+VL  - 24
+IS  - 5
+DO  - 10.3390/s24051533
+UR  - https://doi.org/10.3390/s24051533
+SP  - 1533
+ER  - 
+
+TY  - JOUR
+TI  - Person Identification and Imposter Detection Using Footstep Generated Seismic Signals
+AU  - Anchal, Sahil
+AU  - Mukhopadhyay, Bodhibrata
+AU  - Kar, Subrat
+PY  - 2021
+JO  - IEEE Transactions on Instrumentation and Measurement
+VL  - 70
+DO  - 10.1109/TIM.2020.3022486
+UR  - https://doi.org/10.1109/TIM.2020.3022486
+SP  - 1
+EP  - 11
+ER  - 
+
+TY  - JOUR
+TI  - Acoustic intruder detection system for home security
+AU  - Choi, Young-Keun
+AU  - Kim, Ki-Man
+AU  - Jung, Ji-Won
+AU  - Chun, Seung-Yong
+AU  - Park, Kyu-Sik
+PY  - 2005
+JO  - IEEE Transactions on Consumer Electronics
+VL  - 51
+IS  - 1
+DO  - 10.1109/TCE.2005.1405710
+UR  - https://doi.org/10.1109/TCE.2005.1405710
+SP  - 130
+EP  - 138
+ER  - 
+
+TY  - JOUR
+TI  - Acoustic detection based on coherence bandwidth
+AU  - Lee, Changeun
+AU  - Kim, Donghyeon
+AU  - Kim, Kiman
+PY  - 2015
+JO  - Electronics Letters
+VL  - 51
+IS  - 18
+DO  - 10.1049/el.2015.1488
+UR  - https://doi.org/10.1049/el.2015.1488
+SP  - 1387
+EP  - 1388
+ER  - 
+
+TY  - JOUR
+TI  - Active acoustic scene monitoring through spectro-temporal modulation filtering for intruder detection
+AU  - Cheong, Kah-Meng
+AU  - Shen, Yih-Liang
+AU  - Chi, Tai-Shih
+PY  - 2022
+JO  - The Journal of the Acoustical Society of America
+VL  - 151
+IS  - 4
+DO  - 10.1121/10.0010070
+UR  - https://doi.org/10.1121/10.0010070
+SP  - 2444
+EP  - 2452
+ER  - 
+
+TY  - JOUR
+TI  - Sound Event Detection by Pseudo-Labeling in Weakly Labeled Dataset
+AU  - Park, Chungho
+AU  - Kim, Donghyeon
+AU  - Ko, Hanseok
+PY  - 2021
+JO  - Sensors
+VL  - 21
+IS  - 24
+DO  - 10.3390/s21248375
+UR  - https://doi.org/10.3390/s21248375
+SP  - 8375
+ER  - 
+
+TY  - CONF
+TI  - Low-Cost WASN for Real-Time Soundmap Generation
+AU  - Ginovart-Panisello, Gerardo José
+AU  - Vidaña-Vila, Ester
+AU  - Caro-Via, Selene
+AU  - Martínez-Suquía, Carme
+AU  - Freixes, Marc
+AU  - Alsina-Pagès, Rosa Ma
+PY  - 2021
+T2  - The 8th International Symposium on Sensor Science
+DO  - 10.3390/I3S2021Dresden-10162
+UR  - https://doi.org/10.3390/I3S2021Dresden-10162
+SP  - 57
+ER  - 
+
+TY  - JOUR
+TI  - Automatic earthquake recognition and timing from single traces
+AU  - Allen, Rex V.
+PY  - 1978
+JO  - Bulletin of the Seismological Society of America
+VL  - 68
+IS  - 5
+DO  - 10.1785/BSSA0680051521
+UR  - https://doi.org/10.1785/BSSA0680051521
+SP  - 1521
+EP  - 1532
+ER  - 
+
+TY  - JOUR
+TI  - Adaptive STA–LTA with Outlier Statistics
+AU  - Jones, Joshua P.
+AU  - van der Baan, Mirko
+PY  - 2015
+JO  - Bulletin of the Seismological Society of America
+VL  - 105
+IS  - 3
+DO  - 10.1785/0120140203
+UR  - https://doi.org/10.1785/0120140203
+SP  - 1606
+EP  - 1618
+ER  - 
+
+TY  - JOUR
+TI  - Edge of Things: The Big Picture on the Integration of Edge, IoT and the Cloud in a Distributed Computing Environment
+AU  - El-Sayed, Hesham
+AU  - Sankar, Sharmi
+AU  - Prasad, Mukesh
+AU  - Puthal, Deepak
+AU  - Gupta, Akshansh
+AU  - Mohanty, Manoranjan
+AU  - Lin, Chin-Teng
+PY  - 2018
+JO  - IEEE Access
+VL  - 6
+DO  - 10.1109/ACCESS.2017.2780087
+UR  - https://doi.org/10.1109/ACCESS.2017.2780087
+SP  - 1706
+EP  - 1717
+ER  - 
+
+TY  - JOUR
+TI  - The Use of MQTT in M2M and IoT Systems: A Survey
+AU  - Mishra, Biswajeeban
+AU  - Kertesz, Attila
+PY  - 2020
+JO  - IEEE Access
+VL  - 8
+DO  - 10.1109/ACCESS.2020.3035849
+UR  - https://doi.org/10.1109/ACCESS.2020.3035849
+SP  - 201071
+EP  - 201086
+ER  - 
+
+TY  - JOUR
+TI  - Stress-Testing MQTT Brokers: A Comparative Analysis of Performance Measurements
+AU  - Mishra, Biswajeeban
+AU  - Mishra, Biswaranjan
+AU  - Kertesz, Attila
+PY  - 2021
+JO  - Energies
+VL  - 14
+IS  - 18
+DO  - 10.3390/en14185817
+UR  - https://doi.org/10.3390/en14185817
+SP  - 5817
+ER  - 
+
+TY  - JOUR
+TI  - Transport and Application Layer Protocols for IoT: Comprehensive Review
+AU  - Petrescu, Ionel
+AU  - Niculae, Elisabeta
+AU  - Vulturescu, Viorel
+AU  - Dimitrescu, Andrei
+AU  - Ungureanu, Liviu Marian
+PY  - 2025
+JO  - Technologies
+VL  - 13
+IS  - 12
+DO  - 10.3390/technologies13120583
+UR  - https://doi.org/10.3390/technologies13120583
+SP  - 583
+ER  - 
+
+TY  - ELEC
+TI  - MAX9814 Microphone Amplifier with AGC and Low-Noise Microphone Bias
+AU  - Analog Devices
+UR  - https://www.analog.com/en/products/max9814.html
+ER  - 
+
+TY  - ELEC
+TI  - Analog to Digital Converter (ADC) Continuous Mode Driver
+AU  - Espressif Systems
+UR  - https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/adc/adc_continuous.html
+ER  - 
+
+TY  - ELEC
+TI  - FreeRTOS (Supplemental Features)
+AU  - Espressif Systems
+UR  - https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/freertos_additions.html
+ER  - 
+
+TY  - ELEC
+TI  - FAT Filesystem Support
+AU  - Espressif Systems
+UR  - https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/storage/fatfs.html
+ER  - 
+
+TY  - ELEC
+TI  - MQTT Version 3.1.1. OASIS Standard, 29 October 2014
+AU  - OASIS
+PY  - 2014
+UR  - https://www.oasis-open.org/standard/mqttv3-1-1/
+ER  - 
+
+TY  - ELEC
+TI  - ESP-MQTT Programming Guide
+AU  - Espressif Systems
+UR  - https://docs.espressif.com/projects/esp-mqtt/en/latest/esp32/
+ER  - 
+
+TY  - ELEC
+TI  - Eclipse Paho Java Client
+AU  - Eclipse Foundation
+UR  - https://eclipse.dev/paho/clients/java/index.html
+ER  - 
+
+TY  - ELEC
+TI  - Build web apps in WebView
+AU  - Android Developers
+UR  - https://developer.android.com/develop/ui/views/layout/webapps/webview
+ER  - 
+
+TY  - ELEC
+TI  - Foreground services overview
+AU  - Android Developers
+UR  - https://developer.android.com/develop/background-work/services/fgs
+ER  - 
+
+TY  - ELEC
+TI  - Notification runtime permission
+AU  - Android Developers
+UR  - https://developer.android.com/develop/ui/compose/notifications/notification-permission
+ER  - 

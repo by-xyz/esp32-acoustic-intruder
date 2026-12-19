@@ -1,0 +1,62 @@
+<!doctype html><html lang="id"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Tempolong</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body>
+<header><b class="logo" data-i="wave"></b><h1>Tempolong</h1><button aria-label="Notifikasi" id="bell" data-i="bell"></button></header>
+<main>
+<section id="home">
+<div class="hero">
+ <img src="home.svg" alt="">
+ <span id="room"><i data-i="pin"></i><span id="roomName">Kamar utama</span></span>
+ <h2 id="state">Belum terhubung</h2>
+ <div id="sub"></div>
+ <div id="progress" hidden><div></div></div>
+ <button id="toggle"></button>
+</div>
+<div id="notice" hidden></div>
+<div class="box graph">
+ <div class="line"><h3>Aktivitas suara</h3><span class="tag" id="tag">Menunggu</span></div>
+ <div class="metrics"><div><label>Rasio STA/LTA</label><strong id="ratio">—</strong></div><div><label><em></em>Ambang η</label><strong id="eta">—</strong></div></div>
+ <svg id="plot" viewBox="0 0 324 92" preserveAspectRatio="none" role="img" aria-label="Grafik rasio suara dan garis ambang"></svg>
+ <div class="axis"><span>60 dtk lalu</span><span>30 dtk</span><span>Sekarang</span></div>
+</div>
+<div class="line tools"><h3>Kontrol perangkat</h3><button id="details">Detail <i data-i="right"></i></button></div>
+<div class="actions"><button id="cal"><i data-i="tune"></i>Kalibrasi ulang</button><button id="test"><i data-i="siren"></i>Tes alarm</button></div>
+<div class="health"><span><i data-i="sd"></i><span id="sd">microSD —</span></span><span><i data-i="wifi"></i><span id="wifi">Wi-Fi —</span></span></div>
+<div class="line tools"><h3>Aktivitas terbaru</h3><button id="more">Lihat semua <i data-i="right"></i></button></div>
+<div id="recent" class="box list"></div>
+</section>
+<section id="history" hidden>
+<div class="line"><h2>Riwayat</h2><button id="export"><i data-i="down"></i>Ekspor CSV</button></div>
+<p>Waktu penerimaan di ponsel. Maksimal 200 kejadian terakhir untuk perangkat ini.</p>
+<div class="filters"><button class="selected" data-filter="all">Semua</button><button data-filter="DETECTED">Deteksi</button><button data-filter="system">Sistem</button></div>
+<div id="log" class="box list"></div>
+</section>
+<section id="settings" hidden>
+<h2>Pengaturan</h2>
+<div class="box settings">
+ <div class="line"><h3>Koneksi MQTT</h3><span class="tag" id="link"></span></div>
+ <p id="message"></p>
+ <form id="connection">
+ <fieldset id="fields">
+ <label>Nama ruangan<input id="name" required maxlength="30" value="Kamar utama"></label>
+ <div class="row"><label>Host broker<input id="host" required maxlength="253" value="192.168.137.1" autocomplete="off" autocapitalize="off"></label><label>Port<input id="port" type="number" inputmode="numeric" required min="1" max="65535" value="1885"></label></div>
+ <label>ID perangkat<input id="device" required value="kamar01" maxlength="32" pattern="[a-zA-Z0-9_\-]+" autocapitalize="off"></label>
+ <label>Pengguna<input id="user" required value="ponsel" maxlength="100" autocomplete="off" autocapitalize="off"></label>
+ <label>Sandi broker<input id="pass" type="password" autocomplete="off" maxlength="200" placeholder="Lihat jendela Mulai Tempolong"></label>
+ <label class="check"><input type="checkbox" id="tls">Enkripsi TLS</label>
+ <small id="hint">Tanpa TLS, gunakan hanya hotspot privat tepercaya.</small>
+ </fieldset>
+ <button class="primary" id="connect">Hubungkan</button>
+ </form>
+</div>
+<div class="box settings"><h3>Notifikasi Android</h3><p id="permit"></p><button id="notify" class="secondary"></button></div>
+<button id="help" class="secondary">Panduan koneksi</button>
+<p class="foot">Tempolong 1.0 · ESP32 Acoustic Intruder</p>
+</section>
+</main>
+<nav><button class="active" data-tab="home"><i data-i="home"></i>Pantau</button><button data-tab="history"><i data-i="history"></i>Riwayat</button><button data-tab="settings"><i data-i="gear"></i>Pengaturan</button></nav>
+<dialog id="sheet"><div class="line"><h3 id="heading"></h3><button aria-label="Tutup" data-i="close" id="close"></button></div><div id="description"></div><button class="primary" id="okay"></button></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

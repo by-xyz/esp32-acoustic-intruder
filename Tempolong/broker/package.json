@@ -1,0 +1,1 @@
+{"name":"tempolong-lan","version":"1.0.0","type":"module","private":true,"dependencies":{"aedes":"2.1.0"},"devDependencies":{"mqtt":"5.14.1"}}

@@ -1,0 +1,9 @@
+*.pdf binary
+*.apk binary
+*.docx binary
+*.zip binary
+*.jar binary
+*.ris text eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+Tempolong/android/gradlew text eol=lf

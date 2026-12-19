@@ -1,0 +1,14 @@
+**/Secrets.h
+**/local.properties
+node_modules/
+.gradle/
+build/
+*.apk
+*.bin
+*.jks
+*.log
+.idea/
+.qa/
+*.pem
+*.p12
+local.private.json
